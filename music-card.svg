@@ -1,4 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="480" height="120">
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="120" viewBox="0 0 480 120" role="img" aria-label="Queen — Killer Qeen">
+  <title>Queen — Killer Qeen</title>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#0a0315"/>
@@ -8,36 +9,32 @@
       <stop offset="0%" stop-color="#1e0a3c" stop-opacity="0.45"/>
       <stop offset="60%" stop-color="#1e0a3c" stop-opacity="0"/>
     </linearGradient>
-    <clipPath id="cover-clip">
-      <rect x="12" y="12" width="96" height="96" rx="8"/>
-    </clipPath>
-    <clipPath id="card-clip">
-      <rect width="480" height="120" rx="16"/>
-    </clipPath>
+    <clipPath id="cover-clip"><rect x="12" y="12" width="96" height="96" rx="8"/></clipPath>
+    <clipPath id="card-clip"><rect width="480" height="120" rx="16"/></clipPath>
     <style>
-      @keyframes wm   { 0%{transform:translateX(0)}   100%{transform:translateX(-50%)} }
-      @keyframes wm2  { 0%{transform:translateX(0)}   100%{transform:translateX(50%)}  }
-      @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:0.5} }
-      .wa { animation: wm  6s linear infinite; }
+      @keyframes wm { 0% { transform: translateX(0) } 100% { transform: translateX(-50%) } }
+      @keyframes wm2 { 0% { transform: translateX(0) } 100% { transform: translateX(50%) } }
+      @keyframes pulse { 0%, 100% { opacity: 1 } 50% { opacity: 0.5 } }
+      .wa { animation: wm 6s linear infinite; }
       .wb { animation: wm2 9s linear infinite; }
       .ring { animation: pulse 2s ease-in-out infinite; }
-    </style>
+</style>
   </defs>
 
   <rect width="480" height="120" rx="16" fill="url(#bg)"/>
-  <rect width="480" height="120" rx="16" fill="url(#fade)" clip-path="url(#card-clip)"/>
+  <rect width="480" height="120" rx="16" fill="url(#fade)"/>
 
   <g clip-path="url(#card-clip)">
     <g class="wa"><path fill="rgba(255,255,255,0.06)" d="M0,95 C60,82 120,108 180,95 C240,82 300,108 360,95 C420,82 480,108 540,95 C600,82 660,108 720,95 L720,120 L0,120 Z"/></g>
     <g class="wb"><path fill="rgba(255,255,255,0.04)" d="M0,102 C80,90 160,114 240,102 C320,90 400,114 480,102 C560,90 640,114 720,102 L720,120 L0,120 Z"/></g>
   </g>
 
-  <rect x="12" y="12" width="96" height="96" rx="8" fill="#1e0a3c" opacity="0.5"/><text x="60" y="66" text-anchor="middle" font-size="36" font-family="Arial">♫</text>
+  <rect x="12" y="12" width="96" height="96" rx="8" fill="#1e0a3c" opacity="0.5"/><text x="60" y="70" text-anchor="middle" font-size="36" fill="white">♫</text>
   <rect x="12" y="12" width="96" height="96" rx="8" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
 
   <text x="124" y="36" font-family="Arial,sans-serif" font-size="10" fill="rgba(255,255,255,0.45)" font-weight="600" letter-spacing="1.5">СЕЙЧАС ИГРАЕТ</text>
-  <text x="124" y="60" font-family="Arial,sans-serif" font-size="17" fill="white" font-weight="700">Back In Black</text>
-  <text x="124" y="80" font-family="Arial,sans-serif" font-size="13" fill="rgba(255,255,255,0.6)">AC/DC</text>
+  <text x="124" y="60" font-family="Arial,sans-serif" font-size="17" fill="white" font-weight="700">Killer Qeen</text>
+  <text x="124" y="80" font-family="Arial,sans-serif" font-size="13" fill="rgba(255,255,255,0.6)">Queen</text>
 
   <rect x="124" y="96" width="220" height="3" rx="2" fill="rgba(255,255,255,0.1)"/>
   <rect x="124" y="96" width="90" height="3" rx="2" fill="#1e0a3c" opacity="0.8"/>
