@@ -3,7 +3,7 @@
 
 [![Badge](https://img.shields.io/github/issues/IsNotAcceptable/VKMusic-readme?style=for-the-badge)](https://github.com/IsNotAcceptable/VKMusic-readme/issues)
 [![Badge](https://img.shields.io/github/forks/IsNotAcceptable/VKMusic-readme?style=for-the-badge)](https://github.com/IsNotAcceptable/VKMusic-readme/network)
-[![Badge](https://img.shields.io/github/stars/IsNotACceptable/VKMusic-readme?style=for-the-badge)](https://github.com/IsNotAcceptable/VKMusic-readme/stargazers)
+[![Badge](https://img.shields.io/github/stars/IsNotAcceptable/VKMusic-readme?style=for-the-badge)](https://github.com/IsNotAcceptable/VKMusic-readme/stargazers)
 <!-- vkmusic-start -->
 
 ![Now Playing](./music-card.svg?v=d9729ad7c1)
@@ -39,7 +39,7 @@
 
 | Переменная | Значение | Обязательно? | Откуда взять |
 |-----------|---------|--------|-----------|
-| `VK_TOKEN` | Service Access Token от ВКонтакте | ✅ Да | vk.com/dev → Настройки приложения |
+| `VK_TOKEN` | Service Access Token от ВКонтакте | ✅ Да | vkhost → Настройки приложения |
 | `LASTFM_API_KEY` | API Key от Last.fm | ⚠️ Опционально | last.fm/api → API Account |
 | `LASTFM_USERNAME` | Ваш username Last.fm | ⚠️ Опционально* | Ваш логин Last.fm |
 

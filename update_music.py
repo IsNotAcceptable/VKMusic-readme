@@ -10,6 +10,9 @@ if __name__ == '__main__':
     
     if is_now_playing:
         cover_url = get_cover_url(artist, title)
+        prev_artist, prev_title, prev_cover = get_last_track()
+        if not cover_url and (prev_artist, prev_title) == (artist, title):
+            cover_url = prev_cover
         save_last_track(artist, title, cover_url)
     else:
         artist, title, cover_url = get_last_track()

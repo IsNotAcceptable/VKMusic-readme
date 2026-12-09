@@ -4,7 +4,7 @@ import requests
 
 def get_vk_music():
     try:
-        r = requests.get('https://api.vk.com/method/status.get', params={
+        r = requests.get('https://api.vk.com/method/status.get', timeout=10, params={
             'access_token': os.environ['VK_TOKEN'],
             'v': '5.131'
         }).json()
