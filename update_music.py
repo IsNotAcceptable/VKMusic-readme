@@ -1,5 +1,5 @@
 from vk import get_vk_music
-from lastfm import get_cover_url
+from covers import get_cover_url
 from card import generate_svg
 from readme import update_readme
 from cache import get_last_track, save_last_track

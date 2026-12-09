@@ -26,24 +26,9 @@
 3. Подтвердить вход
 4. Скопируйте токен после `access_token=` до символа `&`
 
-#### Last.fm API (опционально)
-1. Перейдите на [last.fm/api](https://www.last.fm/api)
-2. Кликните **Get an API Account**
-3. Зарегистрируйтесь/авторизуйтесь
-4. Создайте **API Application**
-5. Скопируйте ваше **API Key** и **Username** (ваш логин Last.fm)
-
 ### 2️⃣ Добавление GitHub Secrets
 
 Перейдите в **Settings → Secrets and variables → Actions** вашего репозитория и добавьте следующие секреты:
-
-| Переменная | Значение | Обязательно? | Откуда взять |
-|-----------|---------|--------|-----------|
-| `VK_TOKEN` | Service Access Token от ВКонтакте | ✅ Да | vkhost → Настройки приложения |
-| `LASTFM_API_KEY` | API Key от Last.fm | ⚠️ Опционально | last.fm/api → API Account |
-| `LASTFM_USERNAME` | Ваш username Last.fm | ⚠️ Опционально* | Ваш логин Last.fm |
-
-*Если вы используете Last.fm, нужны оба параметра для получения информации о текущем треке
 
 ### 3️⃣ Бэйджик трека
 

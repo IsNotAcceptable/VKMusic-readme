@@ -30,8 +30,6 @@ jobs:
       - name: Run update script
         env:
           VK_TOKEN: ${{ secrets.VK_TOKEN }}
-          LASTFM_API_KEY: ${{ secrets.LASTFM_API_KEY }}
-          LASTFM_USERNAME: ${{ secrets.LASTFM_USERNAME }}
         run: |
           python update_music.py
           echo "Script execution completed successfully"
