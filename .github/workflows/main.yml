@@ -41,9 +41,5 @@ jobs:
           git config --local user.email "action@github.com"
           git config --local user.name "GitHub Action"
           git add -A
-          if [ -z "$(git status --porcelain)" ]; then
-            git commit --allow-empty -m "chore: Trigger workflow [skip ci]"
-          else
-            git commit -m "chore: Update music card [skip ci]"
-          fi
+          git diff --cached --quiet || git commit -m "chore: Update music card [skip ci]"
           git push

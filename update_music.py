@@ -6,22 +6,15 @@ from cache import get_last_track, save_last_track
 
 if __name__ == '__main__':
     artist, title = get_vk_music()
-    print(f'Трек: {artist} — {title}')
-    
     is_now_playing = bool(artist and title)
     
-    # Если музыка не играет, берём последний трек из кеша
-    if not is_now_playing:
-        artist, title, _ = get_last_track()
-        print(f'Используем последний трек: {artist} — {title}')
-    
-    cover_url = None
-    if artist and title:
+    if is_now_playing:
         cover_url = get_cover_url(artist, title)
-        print(f'Обложка: {cover_url}')
-        # Сохраняем только если получили текущий трек
-        if is_now_playing:
-            save_last_track(artist, title, cover_url)
+        save_last_track(artist, title, cover_url)
+    else:
+        artist, title, cover_url = get_last_track()
+
+    print(f'Трек: {artist} - {title}, обложка: {cover_url}')
 
     svg = generate_svg(artist, title, cover_url, is_now_playing=is_now_playing)
 

@@ -1,4 +1,5 @@
 import time
+import hashlib
 
 
 def update_readme(svg_path='./music-card.svg'):
@@ -14,8 +15,10 @@ def update_readme(svg_path='./music-card.svg'):
         print('Теги не найдены в README.md!')
         return
 
-    ts = int(time.time())
-    badge = f'![Now Playing]({svg_path}?v={ts})'
+    with open(svg_path, 'rb') as f:
+        ver = hashlib.md5(f.read()).hexdigest()[:10]
+    badge = f'![Now Playing]({svg_path}?v={ver})'
+
     new_content = (
         content[:start_idx + len(start_tag)]
         + f'\n\n{badge}\n\n'
