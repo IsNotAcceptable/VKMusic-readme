@@ -6,7 +6,7 @@
 [![Badge](https://img.shields.io/github/stars/IsNotAcceptable/VKMusic-readme?style=for-the-badge)](https://github.com/IsNotAcceptable/VKMusic-readme/stargazers)
 <!-- vkmusic-start -->
 
-![Now Playing](./music-card.svg?v=d9729ad7c1)
+![Now Playing](./music-card.svg?v=c9e2588c23)
 
 <!-- vkmusic-end -->
 
