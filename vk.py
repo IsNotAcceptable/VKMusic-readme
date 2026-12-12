@@ -3,7 +3,7 @@ import re
 import requests
 
 SEPAR = re.compile(r'\s[—–-]\s|[—–]')
-PREF = re.compile(r'^\w(]+')
+PREF = re.compile(r'^[^\w(]+')
 
 def parse_status(text):
     """'🎵 Artist — Title' -> ('Artist', 'Title'), иначе (None, None)"""
