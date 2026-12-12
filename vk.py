@@ -1,6 +1,17 @@
 import os
+import re
 import requests
 
+SEPAR = re.compile(r'\s[---]\s|[--]')
+PREF = re.compile(r'^\w(]+')
+
+def parse_status(text):
+    """'🎵 Artist — Title' -> ('Artist', 'Title'), иначе (None, None)"""
+    text = PREFIX.sub('', text or '').strip()
+    parts = SEPARATOR.split(text, maxsplit=1)
+    if len(parts) == 2 and parts[0].strip() and parts[1].strip():
+        return parts[0].strip(), parts[1].strip()
+    return None, None
 
 def get_vk_music():
     try:
@@ -9,17 +20,15 @@ def get_vk_music():
             'v': '5.131'
         }).json()
 
-        if 'error' in r:
-            print(f"VK error: {r['error']}")
-            return None, None
-
-        text = r.get('response', {}).get('text', '')
-        if '—' in text:
-            parts = text.split('—', 1)
-            return parts[0].strip(), parts[1].strip()
-
-        return None, None
 
     except Exception as e:
-        print(f"VK exception: {e}")
+        print(f'VK exception: {e}')
         return None, None
+
+    if 'error' in r:
+        print(f"VK error: {r['error']}")
+        return None, None
+
+    text = r.get('response', {}).get('text', '')
+    print(f'VK status: {text!r}')
+    return parse_status(text)
